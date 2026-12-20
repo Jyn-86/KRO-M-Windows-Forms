@@ -2,6 +2,106 @@
   "version": 4,
   "targets": {
     "net10.0-windows": {
+      "NAudio/3.4.0": {
+        "type": "package",
+        "dependencies": {
+          "NAudio.Core": "3.4.0",
+          "NAudio.Midi": "3.4.0",
+          "NAudio.Wasapi": "3.4.0",
+          "NAudio.WinMM": "3.4.0"
+        },
+        "compile": {
+          "lib/net9.0/NAudio.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "NAudio.Core/3.4.0": {
+        "type": "package",
+        "dependencies": {
+          "System.Numerics.Tensors": "9.0.0"
+        },
+        "compile": {
+          "lib/net9.0/NAudio.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "NAudio.Midi/3.4.0": {
+        "type": "package",
+        "dependencies": {
+          "NAudio.Core": "3.4.0"
+        },
+        "compile": {
+          "lib/net9.0/NAudio.Midi.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.Midi.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "NAudio.Wasapi/3.4.0": {
+        "type": "package",
+        "dependencies": {
+          "NAudio.Core": "3.4.0"
+        },
+        "compile": {
+          "lib/net9.0/NAudio.Wasapi.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.Wasapi.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "NAudio.WinMM/3.4.0": {
+        "type": "package",
+        "dependencies": {
+          "NAudio.Core": "3.4.0",
+          "NAudio.Midi": "3.4.0"
+        },
+        "compile": {
+          "lib/net9.0/NAudio.WinMM.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.WinMM.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "System.Numerics.Tensors/9.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net9.0/System.Numerics.Tensors.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/System.Numerics.Tensors.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
       "YoutubeExplode/6.6.4": {
         "type": "package",
         "compile": {
@@ -18,6 +118,121 @@
     }
   },
   "libraries": {
+    "NAudio/3.4.0": {
+      "sha512": "DbDVOA+LboKfdVhZQAuyjZi2aV1ofgdYi+D+8IV2WchlGufJXVRPBtfxfJE0u2JbqXoAJ4Q1/lpRnQw1aCAh4Q==",
+      "type": "package",
+      "path": "naudio/3.4.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "_manifest/spdx_2.2/manifest.spdx.json",
+        "_manifest/spdx_2.2/manifest.spdx.json.sha256",
+        "lib/net9.0/NAudio.dll",
+        "lib/net9.0/NAudio.xml",
+        "naudio-icon.png",
+        "naudio.3.4.0.nupkg.sha512",
+        "naudio.nuspec"
+      ]
+    },
+    "NAudio.Core/3.4.0": {
+      "sha512": "O3zk7vTHEqe1escA5HSZKf8AxLVnlJd53MHrfYVsq6ejnveksW7Yg4PJzb4T1tfiNBabAY75Xng1Bfa+XOXdMQ==",
+      "type": "package",
+      "path": "naudio.core/3.4.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "_manifest/spdx_2.2/manifest.spdx.json",
+        "_manifest/spdx_2.2/manifest.spdx.json.sha256",
+        "lib/net9.0/NAudio.Core.dll",
+        "lib/net9.0/NAudio.Core.xml",
+        "naudio-icon.png",
+        "naudio.core.3.4.0.nupkg.sha512",
+        "naudio.core.nuspec"
+      ]
+    },
+    "NAudio.Midi/3.4.0": {
+      "sha512": "H6WXg2BmVqT8VRz/2P+ZS1OpNm8b645s2oB7+P9m+0XSkl8UJkzvP0kRVyNMdtcpRmdSyLpsDFffqaKgCXxMvA==",
+      "type": "package",
+      "path": "naudio.midi/3.4.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "_manifest/spdx_2.2/manifest.spdx.json",
+        "_manifest/spdx_2.2/manifest.spdx.json.sha256",
+        "lib/net9.0-windows10.0.19041/NAudio.Midi.dll",
+        "lib/net9.0-windows10.0.19041/NAudio.Midi.xml",
+        "lib/net9.0/NAudio.Midi.dll",
+        "lib/net9.0/NAudio.Midi.xml",
+        "naudio-icon.png",
+        "naudio.midi.3.4.0.nupkg.sha512",
+        "naudio.midi.nuspec"
+      ]
+    },
+    "NAudio.Wasapi/3.4.0": {
+      "sha512": "h7i7uyPSCQoYpI8rjmIeNRqmYNBVyhMERIXmkxvqbI8Sla82vIq6OsDmgZw8Zj3si1iutgIzyk/gCr+Pj9aM2A==",
+      "type": "package",
+      "path": "naudio.wasapi/3.4.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "_manifest/spdx_2.2/manifest.spdx.json",
+        "_manifest/spdx_2.2/manifest.spdx.json.sha256",
+        "lib/net9.0/NAudio.Wasapi.dll",
+        "lib/net9.0/NAudio.Wasapi.xml",
+        "naudio-icon.png",
+        "naudio.wasapi.3.4.0.nupkg.sha512",
+        "naudio.wasapi.nuspec"
+      ]
+    },
+    "NAudio.WinMM/3.4.0": {
+      "sha512": "6+AgTkt+XV63JWOLz51fNt2t0Q6Z3xa7CaiNNYiJBjHQSi1Tbh8ZQdmJ6koJNYI3xXoUgmYjPvWfHsi4Nap+Og==",
+      "type": "package",
+      "path": "naudio.winmm/3.4.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "_manifest/spdx_2.2/manifest.spdx.json",
+        "_manifest/spdx_2.2/manifest.spdx.json.sha256",
+        "lib/net9.0/NAudio.WinMM.dll",
+        "lib/net9.0/NAudio.WinMM.xml",
+        "naudio-icon.png",
+        "naudio.winmm.3.4.0.nupkg.sha512",
+        "naudio.winmm.nuspec"
+      ]
+    },
+    "System.Numerics.Tensors/9.0.0": {
+      "sha512": "hyJB4UlpAi19Xr9AXzu2NuagKC4lPfHObNMEAA0HmqFz2rX7wKgzeYzO/jM/eBHDhnUGFFEjk5cOoJaxqg5J4A==",
+      "type": "package",
+      "path": "system.numerics.tensors/9.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.Numerics.Tensors.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/System.Numerics.Tensors.targets",
+        "lib/net462/System.Numerics.Tensors.dll",
+        "lib/net462/System.Numerics.Tensors.xml",
+        "lib/net8.0/System.Numerics.Tensors.dll",
+        "lib/net8.0/System.Numerics.Tensors.xml",
+        "lib/net9.0/System.Numerics.Tensors.dll",
+        "lib/net9.0/System.Numerics.Tensors.xml",
+        "lib/netstandard2.0/System.Numerics.Tensors.dll",
+        "lib/netstandard2.0/System.Numerics.Tensors.xml",
+        "system.numerics.tensors.9.0.0.nupkg.sha512",
+        "system.numerics.tensors.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
     "YoutubeExplode/6.6.4": {
       "sha512": "5sj6UPLd5Ao8O5U1T/jF46PfEtg0vCsrhviv4M6Na1sn6I0K1waP3tyeyhlvS4J/aiEnNAKAVgJsVnaJQA5i/Q==",
       "type": "package",
@@ -45,6 +260,7 @@
   },
   "projectFileDependencyGroups": {
     "net10.0-windows": [
+      "NAudio >= 3.4.0",
       "YoutubeExplode >= 6.6.4"
     ]
   },
@@ -101,6 +317,10 @@
         "framework": "net10.0-windows7.0",
         "targetAlias": "net10.0-windows",
         "dependencies": {
+          "NAudio": {
+            "target": "Package",
+            "version": "[3.4.0, )"
+          },
           "YoutubeExplode": {
             "target": "Package",
             "version": "[6.6.4, )"

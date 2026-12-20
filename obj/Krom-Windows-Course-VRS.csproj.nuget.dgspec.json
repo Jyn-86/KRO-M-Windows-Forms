@@ -53,6 +53,10 @@
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
           "dependencies": {
+            "NAudio": {
+              "target": "Package",
+              "version": "[3.4.0, )"
+            },
             "YoutubeExplode": {
               "target": "Package",
               "version": "[6.6.4, )"

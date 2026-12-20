@@ -1,9 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "NrhB88jG1lE=",
+  "dgSpecHash": "fjFgQsnlhzU=",
   "success": true,
   "projectFilePath": "C:\\Users\\enzop\\Documents\\C#\\KRO-M-Forms\\Krom-Windows-Course-VRS\\Krom-Windows-Course-VRS\\Krom-Windows-Course-VRS.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\enzop\\.nuget\\packages\\naudio\\3.4.0\\naudio.3.4.0.nupkg.sha512",
+    "C:\\Users\\enzop\\.nuget\\packages\\naudio.core\\3.4.0\\naudio.core.3.4.0.nupkg.sha512",
+    "C:\\Users\\enzop\\.nuget\\packages\\naudio.midi\\3.4.0\\naudio.midi.3.4.0.nupkg.sha512",
+    "C:\\Users\\enzop\\.nuget\\packages\\naudio.wasapi\\3.4.0\\naudio.wasapi.3.4.0.nupkg.sha512",
+    "C:\\Users\\enzop\\.nuget\\packages\\naudio.winmm\\3.4.0\\naudio.winmm.3.4.0.nupkg.sha512",
+    "C:\\Users\\enzop\\.nuget\\packages\\system.numerics.tensors\\9.0.0\\system.numerics.tensors.9.0.0.nupkg.sha512",
     "C:\\Users\\enzop\\.nuget\\packages\\youtubeexplode\\6.6.4\\youtubeexplode.6.6.4.nupkg.sha512"
   ],
   "logs": []

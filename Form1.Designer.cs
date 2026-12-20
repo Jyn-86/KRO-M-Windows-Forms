@@ -48,11 +48,16 @@
             PauseBtn = new Button();
             ComboBox_MenuSelector = new ComboBox();
             Idle_btn = new Button();
+            Playlist_groupBox = new GroupBox();
+            NewPlayList_Button = new Button();
+            videoInfosBindingSource1 = new BindingSource(components);
             SearchMusicGroupBox.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)ListeVideo_dataGridView).BeginInit();
             ((System.ComponentModel.ISupportInitialize)videoInfosBindingSource).BeginInit();
             MusicPLayer_groupBox.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)Player_dataGridView).BeginInit();
+            Playlist_groupBox.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)videoInfosBindingSource1).BeginInit();
             SuspendLayout();
             // 
             // SearchMusicGroupBox
@@ -228,11 +233,35 @@
             Idle_btn.UseVisualStyleBackColor = true;
             Idle_btn.Click += Idle_btn_Click;
             // 
+            // Playlist_groupBox
+            // 
+            Playlist_groupBox.Controls.Add(NewPlayList_Button);
+            Playlist_groupBox.Location = new Point(385, 286);
+            Playlist_groupBox.Name = "Playlist_groupBox";
+            Playlist_groupBox.Size = new Size(303, 224);
+            Playlist_groupBox.TabIndex = 4;
+            Playlist_groupBox.TabStop = false;
+            Playlist_groupBox.Text = "PlayList ";
+            // 
+            // NewPlayList_Button
+            // 
+            NewPlayList_Button.Location = new Point(222, 22);
+            NewPlayList_Button.Name = "NewPlayList_Button";
+            NewPlayList_Button.Size = new Size(75, 23);
+            NewPlayList_Button.TabIndex = 0;
+            NewPlayList_Button.Text = "Nouveau";
+            NewPlayList_Button.UseVisualStyleBackColor = true;
+            // 
+            // videoInfosBindingSource1
+            // 
+            videoInfosBindingSource1.DataSource = typeof(VideoInfos);
+            // 
             // MainPage
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(829, 643);
+            Controls.Add(Playlist_groupBox);
             Controls.Add(Idle_btn);
             Controls.Add(MusicPLayer_groupBox);
             Controls.Add(ComboBox_MenuSelector);
@@ -245,6 +274,8 @@
             ((System.ComponentModel.ISupportInitialize)videoInfosBindingSource).EndInit();
             MusicPLayer_groupBox.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)Player_dataGridView).EndInit();
+            Playlist_groupBox.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)videoInfosBindingSource1).EndInit();
             ResumeLayout(false);
         }
 
@@ -269,5 +300,8 @@
         private DataGridViewTextBoxColumn titleDataGridViewTextBoxColumn1;
         private DataGridViewTextBoxColumn authorDataGridViewTextBoxColumn1;
         private DataGridViewTextBoxColumn videoIdDataGridViewTextBoxColumn1;
+        private GroupBox Playlist_groupBox;
+        private Button NewPlayList_Button;
+        private BindingSource videoInfosBindingSource1;
     }
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Krom-Windows-Course-VRS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+722f5c40ba7391c8f456829977efe688e131be12")]
 [assembly: System.Reflection.AssemblyProductAttribute("Krom-Windows-Course-VRS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Krom-Windows-Course-VRS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
