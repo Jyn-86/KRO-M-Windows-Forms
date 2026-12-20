@@ -1,0 +1,29 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "YoutubeExplode/6.6.4": {
+        "runtime": {
+          "lib/net10.0/YoutubeExplode.dll": {
+            "assemblyVersion": "6.6.4.0",
+            "fileVersion": "6.6.4.0",
+            "localPath": "YoutubeExplode.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "YoutubeExplode/6.6.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5sj6UPLd5Ao8O5U1T/jF46PfEtg0vCsrhviv4M6Na1sn6I0K1waP3tyeyhlvS4J/aiEnNAKAVgJsVnaJQA5i/Q==",
+      "path": "youtubeexplode/6.6.4",
+      "hashPath": "youtubeexplode.6.6.4.nupkg.sha512"
+    }
+  }
+}
